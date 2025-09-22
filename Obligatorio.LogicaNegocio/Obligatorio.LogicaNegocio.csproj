@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Obligatorio.AccesoDatos\Obligatorio.AccesoDatos.csproj" />
+      <ProjectReference Include="..\Obligatorio.DTO\Obligatorio.DTO.csproj" />
+      <ProjectReference Include="..\Obligatorio.LogicaAplicacion\Obligatorio.LogicaAplicacion.csproj" />
+    </ItemGroup>
+
+</Project>
